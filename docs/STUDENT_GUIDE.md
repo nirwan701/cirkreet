@@ -30,9 +30,9 @@ transient simulation.
 The example starts with a 5 V pulse source, a 1 kΩ resistor, and a 100 nF
 capacitor. The ideal RC cutoff frequency is
 
-\[
- f_c = \frac{1}{2\pi RC}
-\]
+$$
+f_c = \frac{1}{2\pi RC}
+$$
 
 For the starter values, the expected cutoff is approximately 1.59 kHz. Use the
 AC plot to see where the output magnitude begins to decrease. Use the
