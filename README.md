@@ -139,7 +139,7 @@ See [the analysis workflow guide](docs/ANALYSIS_WORKFLOW.md) for details.
 
 Start with the [student guide](docs/STUDENT_GUIDE.md), which walks through an
 RC low-pass filter and connects its simulated response to the equation
-\(f_c = 1/(2\pi RC)\).
+$f_c = \frac{1}{2\pi RC}$.
 
 Run the Python lab:
 
